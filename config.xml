@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<widget id="com.worldgta.originalcity" version="1.0.0" xmlns="http://www.w3.org/ns/widgets">
+    <name>World City</name>
+    <description>Original open-world city game prototype</description>
+    <author email="dev@worldcity.local">World City Team</author>
+    <content src="index.html" />
+    <allow-navigation href="*" />
+    <preference name="Orientation" value="landscape" />
+    <preference name="Fullscreen" value="true" />
+    <preference name="AndroidLaunchMode" value="singleTop" />
+    <platform name="android">
+        <preference name="android-minSdkVersion" value="21" />
+        <preference name="android-targetSdkVersion" value="35" />
+    </platform>
+</widget>

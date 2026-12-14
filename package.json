@@ -1,0 +1,31 @@
+{
+  "name": "world-gta-",
+  "version": "1.0.0",
+  "description": "An original Android open-world city game prototype built as a self-contained WebView app.",
+  "main": "index.js",
+  "scripts": {
+    "build": "cordova build android",
+    "android": "cordova run android"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/startcopediwznaga-del/WORLD-GTA-.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/startcopediwznaga-del/WORLD-GTA-/issues"
+  },
+  "homepage": "https://github.com/startcopediwznaga-del/WORLD-GTA-#readme",
+  "devDependencies": {
+    "cordova": "^13.0.0",
+    "cordova-android": "^15.1.0"
+  },
+  "cordova": {
+    "platforms": [
+      "android"
+    ]
+  }
+}
